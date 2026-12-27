@@ -1,6 +1,6 @@
 # Video editor
 
-Six commands for editing talking-head videos, using free tools only. Every command makes a **new copy** next to your video. Your original is never changed.
+Seven commands for editing talking-head videos, using free tools only. Every command makes a **new copy** next to your video. Your original is never changed.
 
 ## How to use
 
@@ -10,6 +10,7 @@ Without Claude Code, you can attach a video in a Claude chat that can reach this
 
 | Type this | What you get | New file ends in |
 |---|---|---|
+| `/join one.mp4 two.mp4` | Clips combined, in order, into one vertical 9:16 video | `_joined` |
 | `/dead-space my-video.mp4` | Long pauses and repeated takes removed | `_tight` |
 | `/color-grade my-video.mp4` | Brighter, balanced colour | `_color` |
 | `/zoom my-video.mp4` | Smooth zoom-ins on key moments | `_zoom` |
@@ -20,6 +21,8 @@ Without Claude Code, you can attach a video in a Claude chat that can reach this
 You can add wishes in plain English, such as `/zoom my-video.mp4 at 5 and 20 seconds`.
 
 ## Best order
+
+Join separate clips first if you have them, then:
 
 1. dead-space
 2. color-grade
