@@ -53,7 +53,7 @@ def main():
     _, top, _ = head_box(a.video, meta, matter, a.start)
     text = a.text.upper()
     _, _, size = title_layer(text, w, h, h / 2, a.colour, a.font)
-    centre = a.y * h if a.y is not None else top + size * 0.05  # head overlaps the lower letters
+    centre = a.y * h if a.y is not None else top + size * 0.17  # head overlaps the lower letters
     colour, alpha, _ = title_layer(text, w, h, centre, a.colour, a.font)
     matter.state = [np.zeros((1, 1, 1, 1), np.float32)] * 4
 
